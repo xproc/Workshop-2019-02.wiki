@@ -18,7 +18,7 @@ We will start at 10:00h on the 5th Feb. and then see, how we go along.
 
 The detailed agenda will be discussed on a separate page.
 
-### Attendees
+## Attendees
 
 Everybody is invited to attend. You do not have to be a member of the Community Group. There is no fee.
 
