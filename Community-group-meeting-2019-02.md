@@ -6,7 +6,7 @@ University of Economics (the [XML Prague](http://www.xmlprague.cz/venue/) venue)
 
 Meeting will be in the room NB 468. This room is in the same building (so called "Nová budova"/"New Building") as main conference sessions. There are lifts and stairs in front of the cloak room. Use lift to go to the floor 4. Then use corridor on your right side, room is almost at the end of the corridor.
 
-Projector and WiFi connectivity will be provided. Also air, electricity and tap water will be there.
+Projector and WiFi connectivity will be provided. Also air, electricity and tap water will be there. And yes: There is also a dish washer.
 
 There are a lot of navigation tables and pointers at the campus so keep trying if you get lost.
 
