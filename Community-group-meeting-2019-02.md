@@ -16,7 +16,7 @@ We will start at 10:00h on the 5th Feb. and then see, how we go along.
 
 ## Agenda
 
-The detailed agenda will be discussed on a separate page.
+The detailed agenda will be discussed on a [separate page](https://github.com/xproc/Workshop-2019-02/wiki/agenda).
 
 ## Attendees
 
@@ -28,4 +28,4 @@ Confirmed so far:
 * Erik Siegel
 * Norm Walsh
 
-Please add your name to the list if you are planning to attend. If you can't edit this page send a mail to Achim.
+Please add your name to the list if you are planning to attend. If you can't edit this page send a mail to Achim or just file an issue.
