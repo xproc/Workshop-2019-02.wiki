@@ -1,4 +1,4 @@
-The next meeting of the **XProc next community group** will take place 5th-6th Feb. 2019 in Prague (Czech Republik).
+The next public meeting of the **XProc next community group** will take place 5th-6th Feb. 2019 in Prague (Czech Republik).
 
 ## Venue
 
@@ -17,3 +17,15 @@ We will start at 10:00h on the 5th Feb. and then see, how we go along.
 ## Agenda
 
 The detailed agenda will be discussed on a separate page.
+
+### Attendees
+
+Everybody is invited to attend. You do not have to be a member of the Community Group. There is no fee.
+
+Confirmed so far:
+* Achim Berndzen
+* Gerrit Imsieke
+* Erik Siegel
+* Norm Walsh
+
+Please add your name to the list if you are planning to attend. If you can't edit this page send a mail to Achim.
