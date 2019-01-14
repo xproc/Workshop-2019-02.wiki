@@ -29,5 +29,6 @@ Confirmed so far:
 * Norm Walsh
 * Ari Nordström
 * David Maus
+* Geert Bormans
 
 Please add your name to the list if you are planning to attend. If you can't edit this page send a mail to Achim or just file an issue.
