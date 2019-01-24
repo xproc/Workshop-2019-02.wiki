@@ -13,3 +13,26 @@ We will agree on the actual agenda at the start of our meeting. We are open to a
   * New steps to process binary document, e.g. p:zip
   * New steps for RDF
   * you name it.
+
+
+Remarks Erik: We haven't put a lot of effort in discussing the steps yet. It might help (?) to streamline the discussion a bit and discuss the steps in (functional) groups, least controversial first. 
+
+* Anything about the *existing* steps (the ones defined now)?
+* Steps for working with text 
+  * Maybe that's ok already?
+* Steps for working with files, directories?
+  * Part of the standard step library or separate?
+  * Ok as they're defined now?
+* Steps for working with zips
+  * Part of the standard step library or separate?
+  * EXProc way or different
+* Steps for working with JSON
+  * Part of the standard step library or separate?
+  * Nothing much yet. What do we want?
+* Steps for working with binary documents
+  * Hmm. Are we going to do this? What?
+    * Metadata extraction from JPG, MP3 and whatever
+    * Resize images (incorporate ImageMagick kind of tricks?)
+  * Part of the standard step library or separate
+* Steps for RDF
+* Steps for ...
