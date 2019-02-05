@@ -15,7 +15,10 @@ Issues
 * #468 is about step type naming. Section 16.5 in the 3.0 spec. First para needs reworking. Issue remains open for now.
 * #511 what about the lifetime of the document properties? Assigning a document to a variable preserves the properties (since documents are immutable). 
   * Document properties of an atomic value (and maps and arrays) are (). Or not? Some atomic types can be typed as json... but not all. Do we need our own bogus content-type for this: application/vnd.xproc+dateTime *or* text/string;datatype=xs:dateTime ?
-  * Lets go for application/octet-stream now and ask for comments in the last call. 
+    * Lets go for application/octet-stream now and ask for comments in the last call. This avoids the issues of casting between content types. 
+    * If something returns an integer is it JSON content-type (JSON only knows doubles) integer, converted to double or not. Or is it an application/octet-stream? If its castable as xs:double, call it JSON.
   * Document properties of a document created through XPath (like doc(...)) gets a base-uri and content-type
   * If there is any way to determine the base uri, the processor should return it 
   * All documents, no matter the source, have document properties 
+* #529 See above.
+  * Do we need something like p:serialize (as an XProc wrapper around fn:serialize())?
