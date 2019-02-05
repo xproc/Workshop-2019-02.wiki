@@ -2,7 +2,7 @@ Just some random thoughts on which steps might be needed for JSON documents.
 
 ### Joining JSON documents together
 
-````
+````xml
 <p:join-JSON>
   <p:input port="source" sequence="true" content-types="application/json" />
   <p:output port="result" content-types="application/json" />
@@ -13,7 +13,7 @@ The same as wrap-sequence for XML and text documents. The result port contains a
 
 ### Selecting from a JSON document
 
-````
+````xml
 <p:select-from-JSON>
   <p:input port="source" content-types="application/json" />
   <p:option name="selector" as="xs:anyAtomicType+" required="true" />
@@ -28,7 +28,7 @@ Error if an array then its an error if the selector is not only a non-negative i
 
 ### Replacing entries in JSON documents
 
-````
+````xml
 <p:replace-in-JSON>
   <p:input port="source" content-types="application/json" />
   <p:option name="selector" as="xs:anyAtomicType" required="true" />
@@ -40,7 +40,7 @@ Replaces a piece in the JSON document with a new value. If source is a map, $sel
 
 ### Delete in a JSON document
 
-````
+````xml
 <p:delete-in-JSON>
   <p:input port="source" content-types="application/json" />
   <p:option name="selector" as="xs:anyAtomicType" required="true()" />
@@ -48,3 +48,15 @@ Replaces a piece in the JSON document with a new value. If source is a map, $sel
 </p:delete-in-JSON>
 ````
 
+### Validation with JSON schema 
+
+Should be moved to validation steps.
+
+```xml
+<p:validate-with-json-schema>
+  <p:input port="source" primary="true" content-types="application/json"/>
+  <p:input port="schema" content-types="application/json"/>
+  <p:output port="result" content-types="application/xml"/>
+  <p:option name="assert-valid" select="true()" as="xs:boolean"/>
+</p:validate-with-json-schema>
+```
