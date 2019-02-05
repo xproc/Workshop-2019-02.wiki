@@ -1,5 +1,14 @@
 # Name of the fish
-?
+* Xavier
+* Xerxes
+* Pipey McPipeface 
+* Putki (no)
+* Kanava
+* Rura (Polish for pipeline)
+* Potrubí (pipeline in Czech)
+* Potryba 
+And the winner is: *kanava*
+
 
 # Agenda
 * Open issues in the spec
