@@ -60,3 +60,7 @@ Should be moved to validation steps.
   <p:option name="assert-valid" select="true()" as="xs:boolean"/>
 </p:validate-with-json-schema>
 ```
+
+Java implementations:
+* [JSON schema validator](https://github.com/everit-org/json-schema)
+* [justify](https://github.com/leadpony/justify)
