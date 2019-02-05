@@ -14,6 +14,8 @@ Issues
     * Backward and forward compatibility will be removed
 * #468 is about step type naming. Section 16.5 in the 3.0 spec. First para needs reworking. Issue remains open for now.
 * #511 what about the lifetime of the document properties? Assigning a document to a variable preserves the properties (since documents are immutable). 
-  * Document properties of an atomic value (and maps and arrays) are ()
+  * Document properties of an atomic value (and maps and arrays) are (). Or not? Some atomic types can be typed as json... but not all. Do we need our own bogus content-type for this: application/vnd.xproc+dateTime *or* text/string;datatype=xs:dateTime ?
+  * Lets go for application/octet-stream now and ask for comments in the last call. 
   * Document properties of a document created through XPath (like doc(...)) gets a base-uri and content-type
   * If there is any way to determine the base uri, the processor should return it 
+  * All documents, no matter the source, have document properties 
