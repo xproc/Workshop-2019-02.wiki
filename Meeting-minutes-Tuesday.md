@@ -19,6 +19,8 @@
   * Document properties of an atomic value (and maps and arrays) are (). Or not? Some atomic types can be typed as json... but not all. Do we need our own bogus content-type for this: application/vnd.xproc+dateTime *or* text/string;datatype=xs:dateTime ?
     * Lets go for application/octet-stream now and ask for comments in the last call. This avoids the issues of casting between content types. 
     * If something returns an integer is it JSON content-type (JSON only knows doubles) integer, converted to double or not. Or is it an application/octet-stream? If its castable as xs:double, call it JSON.
+    * Or: Atomic type is labelled application/vnd.xproc+atomic. Or application/vnd.xproc+integer. But now its a binary according to the current definitions.
+    * Decision: Atomic types have content type application/vnd.xproc+atomic.
   * Document properties of a document created through XPath (like doc(...)) gets a base-uri and content-type
   * If there is any way to determine the base uri, the processor should return it 
   * All documents, no matter the source, have document properties 
