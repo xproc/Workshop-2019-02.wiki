@@ -77,7 +77,7 @@
   * For the really complicated cases, you have to construct the c:request or its JSON equivalent
   * Output content-type is (JSON, XML) is input content-type
   * Detailed response can ask for XML or JSON output
-  * There is work done by Adam Retter for this (EXPath). Have a look at that.
+  * There is work done by Adam Retter for this (EXPath). Have a look at that. http://expath.github.io/expath-cg/specs/http-client-2/#response-entity-body
   * If you need to guess about the content-type, this must be the same as in other steps
   * Entities must be expanded
 
