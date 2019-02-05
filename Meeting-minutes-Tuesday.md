@@ -48,3 +48,25 @@
   * rdf (semantic web steps)
   * json-ld (linked data)
   * binary? Image metadata? Conversions? 
+
+## Standard step library
+
+* Content types for ports of for instance p:xslt, p:xquery need to be reconsidered. 
+  * Source port content types */*
+  * And some more
+* Make more steps operate on sequences? No, it makes sense to keep it as it is.
+* Steps to be discussed:
+  * p:http-request
+  * p:identity 
+  * p:in-scope-names (still needed?)
+  * p:parameters (still needed?)
+  * p:template ==> out, no longer needed.
+* p:identity
+  * Should preserve node identity whenever it can
+* p:in-scope-names
+  * If we keep it it should output a map
+  * Use case? Not much coming up
+  * Remove it 
+* p:parameters is replaced by p:cast-content-type
+* p:cast-content-type should be able to process param-sets (in and out)
+ 
