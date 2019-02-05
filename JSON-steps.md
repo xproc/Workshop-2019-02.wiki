@@ -16,11 +16,15 @@ The same as wrap-sequence for XML and text documents. The result port contains a
 ````
 <p:select-from-JSON>
   <p:input port="source" content-types="application/json" />
-  <p:option name="selector" as="xs:anyAtomicType" required="true" />
+  <p:option name="selector" as="xs:anyAtomicType+" required="true" />
+  <p:option name="complement" as="xs:boolean" default="false()"/>
   <p:output port="result" sequence="true" content-types="application/json" />
 </p:select-from-JSON>
 ````
 Returns a portion of the JSON document on the source port as a new JSON document on the result port. If source is a map, $selector is taken as the key, if it is an array, $selector must be an integer with the index. In any other case it is an error.
+
+Selector can be a list
+Error if an array then its an error if the selector is not only a non-negative integer
 
 ### Replacing entries in JSON documents
 
