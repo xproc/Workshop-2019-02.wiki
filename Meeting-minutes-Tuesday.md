@@ -80,4 +80,13 @@
   * There is work done by Adam Retter for this (EXPath). Have a look at that.
   * If you need to guess about the content-type, this must be the same as in other steps
   * Entities must be expanded
+
+## JSON related steps
+
+* See https://github.com/xproc/Workshop-2019-02/wiki/JSON-steps
+* There is a JSON pointer spec https://tools.ietf.org/html/rfc6901 Should we use this?
+
+
+## Text related steps
+* join text for concatenating texts
  
