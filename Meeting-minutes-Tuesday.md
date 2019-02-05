@@ -39,6 +39,7 @@
 * We probably need some JSON steps in the mandatory standard step library
 * Re-organize the step document by adding grouping?
 * Groups:
+  * text
   * validation
   * file
   * os (includes p:exec)
@@ -69,4 +70,14 @@
   * Remove it 
 * p:parameters is replaced by p:cast-content-type
 * p:cast-content-type should be able to process param-sets (in and out)
+* p:http-request
+  * Input can be JSON. Need to specify this.
+  * Make the http-request parameters options on the step. Or in the input document (must be the same if specified both)
+  * A body that is not a c:request element (or its json equivalent) is a single body
+  * For the really complicated cases, you have to construct the c:request or its JSON equivalent
+  * Output content-type is (JSON, XML) is input content-type
+  * Detailed response can ask for XML or JSON output
+  * There is work done by Adam Retter for this (EXPath). Have a look at that.
+  * If you need to guess about the content-type, this must be the same as in other steps
+  * Entities must be expanded
  
