@@ -24,4 +24,23 @@ Returns a portion of the JSON document on the source port as a new JSON document
 
 ### Replacing entries in JSON documents
 
- 
+````
+<p:replace-in-JSON>
+  <p:input port="source" content-types="application/json" />
+  <p:option name="selector" as="xs:anyAtomicType" required="true" />
+  <p:option name="value" as="item()*" required="true" />
+  <p:output port="result" content-types="application/json" /> 
+</p:replace-in-JSON
+````
+Replaces a piece in the JSON document with a new value. If source is a map, $selector is taken as the key. If there is no entry with this key, nothing will happen. Otherwise a new JSON document with a map is return, where the key-entry is associated with the new value. If source is an array, $selector must be an integer. If the array has such an entry, a new JSON document with an array is return, where [$selector] is $value.
+
+### Delete in a JSON document
+
+````
+<p:delete-in-JSON>
+  <p:input port="source" content-types="application/json" />
+  <p:option name="selector" as="xs:anyAtomicType" required="true()" />
+  <p:output port="result" />
+</p:delete-in-JSON>
+````
+
