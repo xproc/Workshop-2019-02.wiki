@@ -20,9 +20,14 @@
     * Lets go for application/octet-stream now and ask for comments in the last call. This avoids the issues of casting between content types. 
     * If something returns an integer is it JSON content-type (JSON only knows doubles) integer, converted to double or not. Or is it an application/octet-stream? If its castable as xs:double, call it JSON.
     * Or: Atomic type is labelled application/vnd.xproc+atomic. Or application/vnd.xproc+integer. But now its a binary according to the current definitions.
-    * Decision: Atomic types have content type application/vnd.xproc+atomic.
+    * Decision: Atomic types have content type application/vnd.xproc+atomic. Must be in the core spec somewhere.
   * Document properties of a document created through XPath (like doc(...)) gets a base-uri and content-type
   * If there is any way to determine the base uri, the processor should return it 
   * All documents, no matter the source, have document properties 
 * #529 See above.
   * Do we need something like p:serialize (as an XProc wrapper around fn:serialize())?
+
+# Editorial notes in the spec
+
+* JSON documents being not an XDM document? Ok.
+* Notes on p:urify(): Testing for this is platform dependent. This must be possible in the test suite. Note about testing can be removed. 
