@@ -31,3 +31,20 @@
 
 * JSON documents being not an XDM document? Ok.
 * Notes on p:urify(): Testing for this is platform dependent. This must be possible in the test suite. Note about testing can be removed. 
+
+# Step library
+
+* Step (groups) are optional because they might not be applicable in all environments
+* What about p:xquery? No more reasons to have it as optional. Move to required steps.
+* We probably need some JSON steps in the mandatory standard step library
+* Re-organize the step document by adding grouping?
+* Groups:
+  * validation
+  * file
+  * os (includes p:exec)
+  * run (pipeline in pipeline)
+  * xsl-formatter + css-formatter (paged media output)
+  * zip (or compress/uncompress)
+  * rdf (semantic web steps)
+  * json-ld (linked data)
+  * binary? Image metadata? Conversions? 
