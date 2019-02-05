@@ -80,13 +80,28 @@
   * There is work done by Adam Retter for this (EXPath). Have a look at that. http://expath.github.io/expath-cg/specs/http-client-2/#response-entity-body
   * If you need to guess about the content-type, this must be the same as in other steps
   * Entities must be expanded
+* p:sort: Sort a sequence of XML documents
 
 ## JSON related steps
 
 * See https://github.com/xproc/Workshop-2019-02/wiki/JSON-steps
-* There is a JSON pointer spec https://tools.ietf.org/html/rfc6901 Should we use this?
-
+* There is a JSON pointer spec https://tools.ietf.org/html/rfc6901 Should we use this? Or JSON path? Heated discussions. 
+* validate-with-json-schema ==> Move to validation section
+* Park the discussion about the pointer syntax
+* join-json too standard step library
 
 ## Text related steps
 * join text for concatenating texts
+  * Options for separator, first, last
+* CSV related steps? Discuss later.
+* Markdown related steps. To (X)HTML
+* Sorting
+* Counting lines
+* Head, tail (remove from the file category)
+* Sort
+* Encoding issues
+* add text to front/end (p:text-insert)
+* deleting text
+* replacing text
+* RTF? Too rare?
  
