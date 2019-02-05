@@ -7,7 +7,8 @@
 * Rura (Polish for pipeline)
 * Potrubí (pipeline in Czech)
 * Potryba 
-And the winner is: *kanava*
+
+And the winner is: **kanava**
 
 
 # Agenda
