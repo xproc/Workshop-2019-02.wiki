@@ -50,10 +50,61 @@
 # File steps
 * head and tail are gone (now do this with text steps)
 * Steps remain optional
-* tempfile will become create-tempfile
+* file-tempfile will become file-create-tempfile
 * Error handling needs some work
   * deleting something that isn't there is not an error
   * create a directory that is already there is not an error
+  * touch creates a file if it isn't there. Also updates timestamps on directories if possible.
+* Move directory-list and load-directory-list here
   
+# OS Steps
+* All remain optional
+* We added p:exec to the OS steps
+* p:os-cwd should become p:cwd
+* p:os-env should become p:env
+
+# Grouping the standard step library
+* XML steps
+  * add-attribute
+  * add-xml-base 
+  * delete
+  * escape-markup
+  * filter
+  * hash
+  * insert
+  * label-elements
+  * make-absolute-uris
+  * namespace-rename (add namespace-delete?)
+  * pack
+  * rename
+  * replace
+  * set-attributes
+  * split-sequence
+  * string-replace
+  * unescape-markup
+  * unwrap
+  * wrap
+  * uuid
+  * wrap-sequence
+  * xinclude
+  * xslt
+  * xquery
+
+* Generic
+  * cast-content type
+  * compare
+  * count
+  * identity
+  * set-properties
+  * sink
+  * tee
+  
+* Web
+  * http-request  
+  * load
+  * store
+  * www-form-urldecode
+  * www-form-urlencode
+
 
 
