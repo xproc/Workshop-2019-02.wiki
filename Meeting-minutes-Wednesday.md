@@ -50,7 +50,7 @@
 # File steps
 * head and tail are gone (now do this with text steps)
 * Steps remain optional
-* file-tempfile will become file-create-tempfile
+* file-tempfile will become create-tempfile
 * Error handling needs some work
   * deleting something that isn't there is not an error
   * create a directory that is already there is not an error
@@ -58,12 +58,13 @@
 * Move directory-list and load-directory-list here
   
 # OS Steps
-* All remain optional
-* We added p:exec to the OS steps
-* p:os-cwd should become p:cwd
-* p:os-env should become p:env
+* All info like cwd and environment goes into os-info
+  * Define the return XML structure
+* We added p:exec to the OS steps becomes p:os-exec
 
 # Grouping the standard step library
+A + behind a step means it has a match option and is therefore likely to need a JSON equivalent.
+
 * XML steps
   * add-attribute + (for json: add-property)
   * add-xml-base 
@@ -98,6 +99,8 @@
   * set-properties
   * sink
   * tee
+  * archive 
+  * unarchive
   
 * I/O
   * http-request  
@@ -111,4 +114,14 @@ About processing JSON:
 * What expression/pointer language to use? 
   * Proposal: Use XPath match patterns (from XSLT) as default, it can? See https://www.w3.org/TR/xslt-30/#func-map-get
   
+# p:run category
+* Not mandatory
+
+# paged media step category
+* xsl-formatter
+* css-formatter
+* Both optional
+
+# Naming issues
+* text- (head, tail, join)
 
