@@ -1,3 +1,14 @@
+# Attendees
+* Achim Berndzen
+* Gerrit Imsieke
+* Erik Siegel
+* Norm Walsh
+* Ari Nordström
+* David Maus
+* Geert Bormans
+* Martin Kraetke
+* Jirka Kosek
+
 # Name of the fish
 * Xavier
 * Xerxes
