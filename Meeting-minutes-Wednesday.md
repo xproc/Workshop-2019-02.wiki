@@ -35,4 +35,18 @@
   * If you want an XML file in from disk as-is, set the content-type to octet-stream or text.
   * You can specify the manifest as JSON as well
 * zip needs to be supported, everything else is implementation defined
+* What about https://github.com/xproc/3.0-steps/issues/27 ? Closed for now.
+
+# Validation
+* Validation steps all remain optional
+* Possible extra steps:
+  * validate-with-json-schema
+  * Validate-with-rdf-schema
+* xvrl reporting. Report port on any validation step emits this
+  * Schematron validation still should emit svrl or xvrl, select with a parameter
+  * Reports can be in JSON also
+* xvrl is still under development. Separate github repo for this.
+
+
+
 
