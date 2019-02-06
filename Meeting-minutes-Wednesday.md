@@ -75,7 +75,8 @@ A + behind a step means it has a match option and is therefore likely to need a 
   * insert + (json also)
   * label-elements +
   * make-absolute-uris + (json also)
-  * namespace-rename (add namespace-delete?)
+  * namespace-rename
+  * namespace-delete (new)
   * pack
   * rename + (json also)
   * replace + (json also)
@@ -113,9 +114,13 @@ A + behind a step means it has a match option and is therefore likely to need a 
 About processing JSON:
 * What expression/pointer language to use? 
   * Proposal: Use XPath match patterns (from XSLT) as default, it can? See https://www.w3.org/TR/xslt-30/#func-map-get
+
+**SO?**
+* Leave the steps as they are for now
+* None of us is very knowledgeable about this (yet), we need more info and intel 
   
 # p:run category
-* Not mandatory
+* Optional
 
 # paged media step category
 * xsl-formatter
@@ -123,5 +128,15 @@ About processing JSON:
 * Both optional
 
 # Naming issues
-* text- (head, tail, join)
+* text- (head, tail, join) ?
+
+# Unconference day
+* Introduction by Erik (presentation based on the one for Saturday)
+* Achim demos and explains its JSON starwars pipeline
+* Norm demos and explains its markdown pipeline (when it works...)
+* Gerrit will explain something about XVRL
+* Demo of XProc editor by Marco (unless this will go to the demo jam)
+* Questions and comments (ask about JSON support specifically)
+
+
 
