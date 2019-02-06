@@ -1,1 +1,35 @@
 # Attendees
+* Achim Berndzen
+* Gerrit Imsieke
+* Erik Siegel
+* Norm Walsh
+* Ari Nordström
+* David Maus
+* Geert Bormans
+* Martin Kraetke
+* Jirka Kosek
+
+# Compress/zip steps
+* To standard step library!
+* p:unarchive
+  * https://github.com/xproc/3.0-steps/issues/4
+  * Find out what there is? Zip does not store the MIME types.
+  * Step should read multiple files with include/exclude filters on filenames
+  * XML files that have the wrong extension will now be read as application/octet-stream. You can try to de-serialize it later
+  * The archives to process should now get the zip through a port
+  * Add an option to override the content-type on read (so you can for instance force a file to be treated as XML)
+* p:archive
+  * https://github.com/xproc/3.0-steps/issues/3
+  * Documents can be specified in the manifest as:
+    * Specified in the manifest inline
+    * Appearing on the source port (by base-uri)
+    * Loaded from disk (like <p:document>). This happens when there is no document on the source port with the given base-uri.
+  * Documents on the source port not in the manifest are ignored
+  * Error when manifest refers to document you can't find
+  * Manifest is mandatory
+  * Output of the step is now on the result port
+  * There is a report port on which an amended manifest flows out
+  * add a parameters option for specifying options for the compressing (like passwords, etc.). Implementation defined.
+  * The manifest entries can hold serialization options. You can specify defaults on the manifest root element.
+  * If you want an XML file in from disk as-is, set the content-type to octet-stream or text.
+* zip needs to be supported, everything else is implementation defined
