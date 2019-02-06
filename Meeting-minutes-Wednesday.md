@@ -18,6 +18,7 @@
   * XML files that have the wrong extension will now be read as application/octet-stream. You can try to de-serialize it later
   * The archives to process should now get the zip through a port
   * Add an option to override the content-type on read (so you can for instance force a file to be treated as XML)
+  * You can specify you need the manifest as JSON
 * p:archive
   * https://github.com/xproc/3.0-steps/issues/3
   * Documents can be specified in the manifest as:
@@ -32,4 +33,6 @@
   * add a parameters option for specifying options for the compressing (like passwords, etc.). Implementation defined.
   * The manifest entries can hold serialization options. You can specify defaults on the manifest root element.
   * If you want an XML file in from disk as-is, set the content-type to octet-stream or text.
+  * You can specify the manifest as JSON as well
 * zip needs to be supported, everything else is implementation defined
+
