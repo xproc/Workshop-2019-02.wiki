@@ -65,27 +65,27 @@
 
 # Grouping the standard step library
 * XML steps
-  * add-attribute
+  * add-attribute + (for json: add-property)
   * add-xml-base 
-  * delete
+  * delete + (json also)
   * escape-markup
-  * filter
-  * hash
-  * insert
-  * label-elements
-  * make-absolute-uris
+  * filter (json also)
+  * hash + (json also)
+  * insert + (json also)
+  * label-elements +
+  * make-absolute-uris + (json also)
   * namespace-rename (add namespace-delete?)
   * pack
-  * rename
-  * replace
-  * set-attributes
-  * split-sequence
-  * string-replace
+  * rename + (json also)
+  * replace + (json also)
+  * set-attributes + (json: set-properties)
+  * split-sequence (json also)
+  * string-replace + (json also)
   * unescape-markup
-  * unwrap
-  * wrap
-  * uuid
-  * wrap-sequence
+  * unwrap + (json also?)
+  * wrap + (json also)
+  * uuid + (json also)
+  * wrap-sequence (json also)
   * xinclude
   * xslt
   * xquery
@@ -99,12 +99,12 @@
   * sink
   * tee
   
-* Web
+* I/O
   * http-request  
   * load
   * store
   * www-form-urldecode
-  * www-form-urlencode
+  * www-form-urlencode +
 
 
 
