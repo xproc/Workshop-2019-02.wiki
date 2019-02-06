@@ -9,7 +9,7 @@
 * Martin Kraetke
 * Jirka Kosek
 
-# Compress/zip steps
+# Archive related steps
 * To standard step library!
 * p:unarchive
   * https://github.com/xproc/3.0-steps/issues/4
