@@ -107,4 +107,8 @@
   * www-form-urlencode +
 
 
+About processing JSON:
+* What expression/pointer language to use? 
+  * Proposal: Use XPath match patterns (from XSLT) as default, it can? See https://www.w3.org/TR/xslt-30/#func-map-get
+  
 
