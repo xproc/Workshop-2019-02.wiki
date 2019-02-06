@@ -47,6 +47,13 @@
   * Reports can be in JSON also
 * xvrl is still under development. Separate github repo for this.
 
-
+# File steps
+* head and tail are gone (now do this with text steps)
+* Steps remain optional
+* tempfile will become create-tempfile
+* Error handling needs some work
+  * deleting something that isn't there is not an error
+  * create a directory that is already there is not an error
+  
 
 
